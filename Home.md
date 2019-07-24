@@ -1,5 +1,7 @@
 Welcome to the scheduler-Roomba-500 wiki!
 
+Use same electric schematic of MQTT roomba project...
+
 I have a iRobot Roomba 500-series vacuum cleaner robot, but without any remote, or command center or anything; alas, I have to push a button everytime I want the cleaning revolution to start 🙁
 
 You need to modify the variables at the top: set currentDay, currentHour, currentMinute according to the present time.
