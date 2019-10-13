@@ -1,5 +1,9 @@
 Welcome to the scheduler-Roomba-500 wiki!
 
+This is only to setup scheduling one time! no remote control! every time you have to change scheduling you have to attach again ESP01 with new scheduling config!
+
+To remote control roomba use the other project
+
 Use same electric schematic of MQTT roomba project...
 
 I have a iRobot Roomba 500-series vacuum cleaner robot, but without any remote, or command center or anything; alas, I have to push a button everytime I want the cleaning revolution to start 🙁
